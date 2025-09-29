@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Mask Avatar Generator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div id="container">
+        
+        <div id="controls-panel">
+            <header>
+                <div class="brand-title">
+                    <img id="logo-image" src="Billions_Mask.png" alt="Billions Logo Mask">
+                    <h1> Mask Generator</h1>
+                </div>
+                
+                <p>By Baby Nuna.</p>
+            </header>
+
+            <div class="step-card">
+                <h2>1. Upload Your Avatar</h2>
+                <p class="desc">Use PNG/JPG files. The canvas is 600x600.</p>
+                <label for="uploadAvatar" class="custom-file-upload">
+                    Choose Image File
+                </label>
+                <input type="file" id="uploadAvatar" accept="image/*">
+            </div>
+
+            <div class="step-card">
+                <h2>2. Customize Mask Color</h2>
+                <p class="desc">Select any color using the advanced picker.</p>
+                <div class="color-picker-wrapper">
+                    <label for="customColorPicker">Current Color:</label>
+                    <input type="color" id="customColorPicker" value="#007bff"> 
+                </div>
+            </div>
+
+            <div class="step-card final-step">
+                <h2>3. Position & Export</h2>
+                <p class="desc">Drag, rotate, and resize the mask on the canvas before exporting.</p>
+                <button id="downloadBtn" disabled class="action-btn">
+                    Download Final Avatar (.png)
+                </button>
+            </div>
+        </div>
+
+        <div id="canvas-area">
+            <canvas id="result-canvas" width="600" height="600"></canvas>
+            <div id="canvas-overlay-text" class="placeholder-text">
+                Upload an image to start
+            </div>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
